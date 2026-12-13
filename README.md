@@ -2,6 +2,15 @@
 
 On-device face liveness flow in Flutter: a Face ID-style check in 14 screens.
 
+## Screens
+
+<table>
+  <tr><td align="center"><img src="docs/screens/01-intro.png" width="190" alt="Intro"><br><sub>Intro</sub></td><td align="center"><img src="docs/screens/02-camera-access.png" width="190" alt="Camera access"><br><sub>Camera access</sub></td><td align="center"><img src="docs/screens/03-finding-face.png" width="190" alt="Finding face"><br><sub>Finding face</sub></td><td align="center"><img src="docs/screens/04-move-closer.png" width="190" alt="Move closer"><br><sub>Move closer</sub></td></tr>
+  <tr><td align="center"><img src="docs/screens/05-too-dark.png" width="190" alt="Too dark"><br><sub>Too dark</sub></td><td align="center"><img src="docs/screens/06-center-face.png" width="190" alt="Center face"><br><sub>Center face</sub></td><td align="center"><img src="docs/screens/07-hold-still.png" width="190" alt="Hold still"><br><sub>Hold still</sub></td><td align="center"><img src="docs/screens/08-scan-1.png" width="190" alt="Scan 1"><br><sub>Scan 1</sub></td></tr>
+  <tr><td align="center"><img src="docs/screens/09-scan-1-complete.png" width="190" alt="Scan 1 complete"><br><sub>Scan 1 complete</sub></td><td align="center"><img src="docs/screens/10-scan-2.png" width="190" alt="Scan 2"><br><sub>Scan 2</sub></td><td align="center"><img src="docs/screens/11-depth-check.png" width="190" alt="Depth & attention"><br><sub>Depth & attention</sub></td><td align="center"><img src="docs/screens/12-verified.png" width="190" alt="Verified"><br><sub>Verified</sub></td></tr>
+  <tr><td align="center"><img src="docs/screens/13-not-live.png" width="190" alt="Not a live face"><br><sub>Not a live face</sub></td><td align="center"><img src="docs/screens/14-timed-out.png" width="190" alt="Timed out"><br><sub>Timed out</sub></td></tr>
+</table>
+
 ## Stack
 - **UI:** Flutter 3.50 (`flutter/widgets` only), `CustomPainter` + `Ticker` for the
   radial tick ring, 3-D face mesh and badges at display refresh rate. Inter (subset).

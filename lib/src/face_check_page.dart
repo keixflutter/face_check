@@ -439,14 +439,14 @@ class _FaceCheckPageState extends State<FaceCheckPage>
           'Move your head in a circle',
           st.faceLost
               ? 'Keep your whole face inside the circle.'
-              : 'Slowly tilt your head toward the arrow until the ring is complete.'
+              : 'Slowly move your head until the lines light up all the way around.'
         );
       case Phase.scan2:
         return (
           'Move your head in a circle',
           st.faceLost
               ? 'Keep your whole face inside the circle.'
-              : 'Same as before. Follow the arrow until the ring is complete.'
+              : 'Same as before. Light up every line around the circle.'
         );
       case Phase.scan1Done:
         return ('One more time', 'We need a second scan to capture your face from every angle.');
