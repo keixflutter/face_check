@@ -32,3 +32,7 @@ R8 minify is off for release: it breaks ML Kit reflection.
 ## Tuning
 Thresholds: top of `lib/src/face_check_controller.dart`,
 `ParallaxDepth.threshold` in `lib/src/liveness_math.dart`.
+
+## License
+[MIT](LICENSE). Third-party parts (MediaPipe face model data, Inter font, ML Kit,
+sample face) keep their own licenses: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
