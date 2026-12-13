@@ -94,7 +94,7 @@ Everything runs on the device. No frames or face data leave the phone.
   movement clears a noise floor, so the mesh stays steady when the head is still.
 
 ## Performance
-Measured on a Redmi Note 11 Pro+ (MediaTek Dimensity 920, Android 13), release build:
+Measured on a Redmi Note 11 Pro (MediaTek Helio G96, Android 13), release build:
 
 | Metric | Value |
 | --- | --- |
